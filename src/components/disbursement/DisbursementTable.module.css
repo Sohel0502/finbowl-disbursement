@@ -1,0 +1,94 @@
+.scroll {
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1080px;
+}
+
+.th {
+  background: #fbfbfe;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 500;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.thInner {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sortBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-500);
+  white-space: nowrap;
+}
+.sortBtn:disabled { cursor: default; }
+.sortActive { color: var(--ink-900); }
+.sortIcon { width: 15px; height: 15px; color: var(--ink-400); }
+.filterIcon { width: 14px; height: 14px; color: var(--ink-400); cursor: pointer; }
+
+.asc { color: var(--purple-600); }
+.desc { color: var(--purple-600); transform: scaleY(-1); }
+
+.td {
+  border-bottom: 1px solid var(--border);
+  padding: 14px 16px;
+  font-size: 14px;
+  color: var(--ink-900);
+  white-space: nowrap;
+}
+tbody tr:hover .td { background: #fafaff; }
+.rowSelected .td { background: #f6f2ff; }
+.right { text-align: right; }
+.num { font-variant-numeric: tabular-nums; }
+.muted { color: var(--ink-400); }
+
+.link {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: var(--purple-600);
+  font-weight: 500;
+  cursor: pointer;
+}
+.link:hover { text-decoration: underline; }
+
+.person {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.personName { color: var(--ink-900); font-weight: 500; }
+
+.checkCell { width: 44px; padding-left: 20px; padding-right: 4px; }
+.settingsCell {
+  width: 44px;
+  position: sticky;
+  right: 0;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+}
+.th.settingsCell { background: #fbfbfe; }
+.settingsIcon { width: 18px; height: 18px; color: var(--ink-500); }
+
+.check {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--purple-600);
+  cursor: pointer;
+}

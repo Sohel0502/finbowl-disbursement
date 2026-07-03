@@ -1,0 +1,40 @@
+.page {
+  padding: 28px 32px 40px;
+  max-width: 1640px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.statsSkeleton {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.statSkel {
+  height: 96px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, #eeeef4 25%, #f6f6fb 37%, #eeeef4 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: 0 0; }
+}
+
+@media (max-width: 1200px) {
+  .statsSkeleton { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 900px) {
+  .page { padding: 22px 20px 32px; }
+}
+@media (max-width: 700px) {
+  .statsSkeleton { grid-template-columns: repeat(2, 1fr); }
+}

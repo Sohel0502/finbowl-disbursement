@@ -1,0 +1,131 @@
+.page {
+  padding: 28px 32px 48px;
+  max-width: 1500px;
+}
+
+.header { margin-bottom: 20px; }
+.title {
+  margin: 0 0 6px;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink-500);
+}
+.sep { color: var(--ink-400); }
+.current { color: var(--purple-600); font-weight: 500; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  padding: 8px 36px 28px;
+}
+
+.section {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 32px;
+  padding: 28px 0;
+}
+.sectionTitle {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 40px;
+}
+.fieldsStack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.divider { height: 1px; background: var(--border); }
+
+.brokerCard {
+  position: relative;
+  background: #fafafd;
+  border: 1px solid #eeeef4;
+  border-radius: 14px;
+  padding: 24px;
+}
+.brokerGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 40px;
+}
+.removeBroker {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  border: 0;
+  background: none;
+  color: var(--danger);
+  font-size: 13px;
+  font-weight: 600;
+}
+.removeBroker:hover { text-decoration: underline; }
+.addAnother {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: none;
+  color: var(--ink-700);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 4px 0;
+  align-self: flex-start;
+}
+.addAnother:hover { color: var(--purple-600); }
+.addIcon { width: 18px; height: 18px; }
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.cancel,
+.save {
+  height: 46px;
+  padding: 0 26px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+}
+.cancel {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  color: var(--ink-700);
+}
+.cancel:hover { border-color: #d3d3e2; }
+.save {
+  border: 0;
+  color: #fff;
+  background: linear-gradient(180deg, var(--purple-600), var(--purple-700));
+  box-shadow: 0 4px 12px rgba(109, 40, 217, 0.25);
+}
+.save:hover { filter: brightness(1.05); }
+
+@media (max-width: 1100px) {
+  .section { grid-template-columns: 220px 1fr; gap: 24px; }
+}
+@media (max-width: 860px) {
+  .page { padding: 22px 18px 36px; }
+  .card { padding: 8px 20px 22px; }
+  .section { grid-template-columns: 1fr; gap: 16px; padding: 22px 0; }
+  .fields,
+  .brokerGrid { grid-template-columns: 1fr; }
+}
